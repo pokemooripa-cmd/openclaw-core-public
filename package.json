@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-core",
+  "version": "0.1.0",
+  "description": "Authority-aware memory resolution for multi-agent governance systems",
+  "type": "module",
+  "scripts": {
+    "demo": "npx tsx src/demo/run-validation.ts",
+    "snapshot": "npx tsx src/snapshot/generate-snapshot.ts"
+  },
+  "dependencies": {
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "tsx": "^4.21.0"
+  }
+}

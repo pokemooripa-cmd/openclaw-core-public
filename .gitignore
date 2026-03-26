@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+link_snapshots/latest.json
+__pycache__/
+.DS_Store
+*.pyc
+.link_listener_last_update
+.link_state.json
