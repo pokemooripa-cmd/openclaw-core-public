@@ -6,9 +6,9 @@
  */
 
 import type { MemoryCandidate, MemoryEntityType } from '../types';
-import { useStore } from '../../store';
-import { getAgents } from '../../repository';
-import { agentMetaMap } from '../../agentMeta';
+import { useStore } from '../../stubs/store';
+import { getAgents } from '../../stubs/repository';
+import { agentMetaMap } from '../../stubs/agentMeta';
 import { AGENT_SPEC_FILES } from '../source-maps';
 
 /* ── Role-change detection ─────────────────────────────────────────────── */

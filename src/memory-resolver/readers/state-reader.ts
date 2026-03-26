@@ -7,9 +7,9 @@
 
 import type { MemoryCandidate, MemoryEntityType } from '../types';
 import { STATE_SOURCE_MAP, getSourcesForEntity } from '../source-maps';
-import { useStore } from '../../store';
-import { getAgents, getPipelines, getSystemIntegrations, getProjects } from '../../repository';
-import { resolveAgent } from '../../agentResolver';
+import { useStore } from '../../stubs/store';
+import { getAgents, getPipelines, getSystemIntegrations, getProjects } from '../../stubs/repository';
+import { resolveAgent } from '../../stubs/agentResolver';
 
 export function readState(query: string, entityType: MemoryEntityType): MemoryCandidate[] {
   const sources = getSourcesForEntity(STATE_SOURCE_MAP, entityType);

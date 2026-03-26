@@ -11,9 +11,9 @@
 import type { MemoryCandidate, MemoryEntityType, RepoDocAuthorityTier } from '../types';
 import { AUTHORITY_TIER_WEIGHT } from '../types';
 import { GOVERNANCE_SOURCE_MAP, AGENT_SPEC_FILES, getSourcesForEntity } from '../source-maps';
-import { useStore } from '../../store';
-import { getAgents, getProjects } from '../../repository';
-import { agentMetaMap } from '../../agentMeta';
+import { useStore } from '../../stubs/store';
+import { getAgents, getProjects } from '../../stubs/repository';
+import { agentMetaMap } from '../../stubs/agentMeta';
 
 function queryWords(q: string): string[] {
   return q.toLowerCase().split(/\s+/).filter((w) => w.length > 1);
